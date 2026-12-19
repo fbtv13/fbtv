@@ -1,0 +1,13 @@
+{
+  "headline": "FBTV",
+  "menu": [
+    {
+      "label": "Abrir interface FBTV (demonstração)",
+      "data": "https://SEU-USUARIO.github.io/fbtv/web/index.html"
+    },
+    {
+      "label": "Sobre a FBTV",
+      "data": "https://SEU-USUARIO.github.io/fbtv/msx/sobre.json"
+    }
+  ]
+}
