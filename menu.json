@@ -1,13 +1,19 @@
 {
+  "name": "FBTV",
+  "version": "1.0.0",
   "headline": "FBTV",
   "menu": [
     {
-      "label": "Abrir interface FBTV (demonstração)",
-      "data": "https://SEU-USUARIO.github.io/fbtv/web/index.html"
-    },
-    {
-      "label": "Sobre a FBTV",
-      "data": "https://SEU-USUARIO.github.io/fbtv/msx/sobre.json"
+      "label": "Abrir FBTV",
+      "data": {
+        "type": "pages",
+        "items": [
+          {
+            "title": "Entrar na FBTV",
+            "action": "link:https://kito130681.github.io/fbtv/"
+          }
+        ]
+      }
     }
   ]
 }
