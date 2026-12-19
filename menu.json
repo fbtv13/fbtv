@@ -1,15 +1,20 @@
 {
-  "name": "FBTV",
-  "version": "1.0.0",
   "headline": "FBTV",
   "menu": [
     {
-      "label": "Abrir FBTV",
+      "label": "Entrar na FBTV",
       "data": {
         "type": "pages",
+        "headline": "Bem-vindo à FBTV",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,6,6",
+          "icon": "msx-white-soft:link",
+          "color": "msx-glass"
+        },
         "items": [
           {
-            "title": "Entrar na FBTV",
+            "title": "Abrir FBTV",
             "action": "link:https://kito130681.github.io/fbtv/"
           }
         ]
