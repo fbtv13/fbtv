@@ -15,7 +15,7 @@
         "items": [
           {
             "title": "Abrir FBTV",
-            "action": "link:https://fbtv13.github.io/fbtv/msx/menu.json
+            "action": ""action": "link:https://fbtv13.github.io/fbtv/"
           }
         ]
       }
