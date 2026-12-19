@@ -1,0 +1,17 @@
+{
+  "headline": "FBTV",
+  "menu": [
+    {
+      "label": "Entrar na FBTV",
+      "data": {
+        "type": "pages",
+        "items": [
+          {
+            "title": "Abrir FBTV",
+            "action": "link:https://kito130681.github.io/fbtv/"
+          }
+        ]
+      }
+    }
+  ]
+}
