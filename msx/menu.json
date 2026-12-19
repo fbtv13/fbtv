@@ -2,9 +2,16 @@
   "headline": "FBTV",
   "menu": [
     {
+      "icon": "movie",
       "label": "Entrar na FBTV",
       "data": {
         "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:link",
+          "color": "msx-glass"
+        },
         "items": [
           {
             "title": "Abrir FBTV",
